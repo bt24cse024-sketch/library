@@ -4,3 +4,13 @@ Design:
 -Book management
 -Member registratin
 -issue/return system
+database scheme:
+-books table
+-members table
+-book unavailable
+overdue fine calculation:
+-5 rupees per day after due date
+-max fine 500 rupees
+search optimization:
+-indexed search by ISBN
+-Optimized query for title search
