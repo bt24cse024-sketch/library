@@ -1,0 +1,6 @@
+Library Management System
+Module: library core
+Design:
+-Book management
+-Member registratin
+-issue/return system
